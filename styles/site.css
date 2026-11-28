@@ -82,7 +82,15 @@ section { padding-block: clamp(64px, 9vw, 112px); }
 .lang a.on { background: var(--caution); color: var(--caution-ink); }
 .nav-end { display: flex; align-items: center; gap: 12px; }
 @media (max-width: 1060px) { .nav ul { display: none; } .nav-end { margin-left: auto; } }
-@media (max-width: 560px) { .nav .btn-sm { display: none; } .brand { font-size: 1.25rem; } }
+/* phones: the appointment button drops to its own full-width row instead of disappearing */
+@media (max-width: 560px) {
+  html { scroll-padding-top: 128px; }
+  .nav .wrap { flex-wrap: wrap; gap: 10px; padding-block: 10px; min-height: 0; }
+  .nav-end { display: contents; }
+  .lang { margin-left: auto; }
+  .nav .btn-sm { flex-basis: 100%; justify-content: center; }
+  .brand { font-size: 1.25rem; }
+}
 
 /* hero */
 .hero { padding-block: clamp(40px, 6vw, 80px) clamp(56px, 8vw, 96px); position: relative; overflow: hidden; }
