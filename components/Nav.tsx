@@ -1,6 +1,6 @@
 import type { Dict } from "@/content/types";
 import { site } from "@/site.config";
-import { FlagMexico, FlagSpain, FlagUS } from "./Flags";
+import { FlagMexico, FlagUS } from "./Flags";
 
 type Props = { t: Dict; base?: string; enHref: string; esHref: string };
 
@@ -11,7 +11,7 @@ export function LangToggle({ t, enHref, esHref }: { t: Dict; enHref: string; esH
         <FlagUS />EN
       </a>
       <a className={t.lang === "es" ? "on" : ""} href={esHref} hrefLang="es" lang="es" aria-current={t.lang === "es" ? "true" : undefined}>
-        {site.spanishFlag === "mx" ? <FlagMexico /> : <FlagSpain />}ES
+        <FlagMexico />ES
       </a>
     </div>
   );

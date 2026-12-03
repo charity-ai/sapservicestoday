@@ -35,7 +35,7 @@ export const en: Dict = {
   strip: [
     "FMCSA Clearinghouse designations accepted",
     "CDL, transit, aviation, rail, pipeline",
-    "Payment plans available [[confirm]]",
+    "One flat $550 fee",
     "Reports sent straight to your employer",
   ],
   process: {
@@ -73,7 +73,7 @@ export const en: Dict = {
       { title: "No judgment", text: "A clinician who looks like the community she serves and talks to you straight." },
       { title: "Fast scheduling", text: "Every day off the road costs you money. We move your case quickly." },
       { title: "Plain language", text: "No jargon. You will always know your next step and who is responsible for it." },
-      { title: "Fair pricing", text: "One clear $550 fee. Payment plans for drivers who need them." },
+      { title: "Fair pricing", text: "One clear $550 fee. No hidden charges." },
     ],
     photos: [
       { slot: "Photo slot", shot: "Latina transit operator smiling at the wheel of a city bus." },
@@ -95,7 +95,7 @@ export const en: Dict = {
     h2: "One fee. No surprise charges.",
     ticketEyebrow: "Complete SAP program",
     price: "$550",
-    priceNote: "Flat fee · payment plans available",
+    priceNote: "Flat fee",
     includes: [
       "Initial SAP evaluation, in person or by live video",
       "Individualized education or treatment recommendation",
@@ -159,7 +159,7 @@ export const en: Dict = {
       { q: "What is a DOT SAP evaluation?", a: "It is a required assessment by a DOT-qualified Substance Abuse Professional after a drug or alcohol testing violation. Your SAP recommends education or treatment, then confirms you completed it before you can take a return-to-duty test." },
       { q: "Can any counselor do my SAP evaluation?", a: "No. Only a DOT-qualified SAP can perform it. A regular counselor's evaluation will not count toward your return to duty." },
       { q: "Can I do my evaluation online?", a: "DOT has allowed remote SAP evaluations by live video. Call us and we'll confirm the right option for your case. [[confirm]]" },
-      { q: "How much does a SAP evaluation cost?", a: "Our complete SAP program is a flat $550, with payment plans available. Recommended education, treatment and drug tests are billed separately by those providers." },
+      { q: "How much does a SAP evaluation cost?", a: "Our complete SAP program is a flat $550. Recommended education, treatment and drug tests are billed separately by those providers." },
       { q: "How long does the whole process take?", a: "It depends on what education or treatment is recommended. We schedule your first evaluation quickly and keep your reports moving so you aren't waiting on paperwork." },
       { q: "Do I have to go back to the same employer?", a: "No. Your compliance report goes to your current employer, and you can share it with a future employer, who then orders your return-to-duty test." },
       { q: "What should I bring to my first appointment?", a: "Your violation paperwork, a photo ID, and the name and contact information of your employer's Designated Employer Representative (DER)." },

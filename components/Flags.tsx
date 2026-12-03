@@ -10,15 +10,6 @@ export function FlagUS() {
   );
 }
 
-export function FlagSpain() {
-  return (
-    <svg viewBox="0 0 750 500" width="22" height="12" aria-hidden="true">
-      <rect width="750" height="500" fill="#AA151B" />
-      <rect y="125" width="750" height="250" fill="#F1BF00" />
-    </svg>
-  );
-}
-
 export function FlagMexico() {
   return (
     <svg viewBox="0 0 21 12" width="22" height="12" aria-hidden="true">

@@ -33,9 +33,6 @@ export const site = {
    */
   callbackEndpoint: "",
 
-  /** Spanish flag on the EN/ES toggle: "es" = Spain, "mx" = Mexico. */
-  spanishFlag: "es" as "es" | "mx",
-
   /**
    * Review mode shows the same review markers Mabel saw on Option A: the top ribbon,
    * the orange "confirm" tags, photo-slot notes and builder notes.

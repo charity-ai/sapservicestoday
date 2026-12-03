@@ -37,7 +37,7 @@ export const es: Dict = {
   strip: [
     "Aceptamos designaciones en el FMCSA Clearinghouse",
     "CDL, transporte público, aviación, tren, ductos",
-    "Planes de pago disponibles [[confirmar]]",
+    "Un solo pago fijo de $550",
     "Enviamos los reportes directo a su empleador",
   ],
   process: {
@@ -75,7 +75,7 @@ export const es: Dict = {
       { title: "Sin juzgar", text: "Una terapeuta que se parece a la comunidad que atiende y que le habla claro." },
       { title: "Citas rápidas", text: "Cada día sin trabajar le cuesta dinero. Movemos su caso rápido." },
       { title: "Palabras sencillas", text: "Sin palabras difíciles. Siempre sabrá cuál es su siguiente paso y quién se encarga." },
-      { title: "Precio justo", text: "Un solo pago claro de $550. Planes de pago para choferes que los necesitan." },
+      { title: "Precio justo", text: "Un solo pago claro de $550. Sin cargos ocultos." },
     ],
     photos: [
       { slot: "Espacio para foto", shot: "Operadora latina de transporte público, sonriendo al volante de un autobús." },
@@ -97,7 +97,7 @@ export const es: Dict = {
     h2: "Un solo pago. Sin cobros sorpresa.",
     ticketEyebrow: "Programa SAP completo",
     price: "$550",
-    priceNote: "Pago fijo · planes de pago disponibles",
+    priceNote: "Pago fijo",
     includes: [
       "Primera evaluación SAP, en persona o por video en vivo",
       "Recomendación de educación o tratamiento hecha para usted",
@@ -161,7 +161,7 @@ export const es: Dict = {
       { q: "¿Qué es una evaluación SAP del DOT?", a: "Es una evaluación obligatoria con un Substance Abuse Professional calificado por el DOT. Se hace después de una violación en una prueba de drogas o alcohol. Su SAP le recomienda educación o tratamiento. Después confirma que usted lo terminó. Solo entonces puede hacer la prueba para volver al trabajo." },
       { q: "¿Cualquier consejero puede hacer mi evaluación SAP?", a: "No. Solo un SAP calificado por el DOT puede hacerla. La evaluación de un consejero normal no cuenta para volver al trabajo." },
       { q: "¿Puedo hacer mi evaluación en línea?", a: "El DOT ha permitido evaluaciones SAP a distancia por video en vivo. Llámenos y le diremos cuál es la mejor opción para su caso. [[confirmar]]" },
-      { q: "¿Cuánto cuesta una evaluación SAP?", a: "Nuestro programa SAP completo cuesta $550 fijos, con planes de pago. La educación, el tratamiento y las pruebas de drogas recomendados los cobran aparte esos proveedores." },
+      { q: "¿Cuánto cuesta una evaluación SAP?", a: "Nuestro programa SAP completo cuesta $550 fijos. La educación, el tratamiento y las pruebas de drogas recomendados los cobran aparte esos proveedores." },
       { q: "¿Cuánto tarda todo el proceso?", a: "Depende de la educación o el tratamiento que se recomiende. Le damos su primera cita rápido y movemos sus reportes para que no tenga que esperar por papeles." },
       { q: "¿Tengo que regresar con el mismo empleador?", a: "No. Su reporte va a su empleador actual. Usted puede compartirlo con un empleador nuevo. Ese empleador pide su prueba para volver al trabajo." },
       { q: "¿Qué debo traer a mi primera cita?", a: "Los papeles de su violación, una identificación con foto, y el nombre y contacto del Designated Employer Representative (DER, la persona encargada en su empresa)." },
