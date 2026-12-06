@@ -10,7 +10,7 @@ export function PrivacyPage({ t }: { t: Dict }) {
   return (
     <>
       <a className="skip" href="#main">{t.skip}</a>
-      {site.review && <div className="demo"><p>{t.review.ribbon}</p></div>}
+      {site.review && site.reviewRibbon && <div className="demo"><p>{t.review.ribbon}</p></div>}
       <Nav t={t} base={home} enHref="/privacy/" esHref="/es/privacidad/" />
       <main id="main">
         <section>

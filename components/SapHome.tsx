@@ -13,7 +13,7 @@ export function SapHome({ t }: { t: Dict }) {
     <>
       <JsonLd t={t} />
       <a className="skip" href="#main">{t.skip}</a>
-      {site.review && <div className="demo"><p>{t.review.ribbon}</p></div>}
+      {site.review && site.reviewRibbon && <div className="demo"><p>{t.review.ribbon}</p></div>}
       <Nav t={t} enHref="/" esHref="/es/" />
 
       <main id="main">

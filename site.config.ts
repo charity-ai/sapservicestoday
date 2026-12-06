@@ -39,4 +39,7 @@ export const site = {
    * Turn OFF for launch, after every "confirm" item is answered in content/en.ts and content/es.ts.
    */
   review: true,
+
+  /** The yellow "review copy" ribbon at the top of every page. Removed Dec 6, 2026 at Charity's request; other review markers stay until launch. */
+  reviewRibbon: false,
 };
