@@ -190,7 +190,7 @@ export const articles: Article[] = [
       tag: "Clearinghouse",
       title: "How to get out of prohibited status",
       description: "What \"prohibited\" means in the FMCSA Clearinghouse, how it affects your CDL in California, and the only legal way to get back to \"not prohibited.\"",
-      intro: "Seeing the word \"prohibited\" next to your name can feel like a door slamming shut. It is not. It is a status, and statuses change. Right now it means you cannot drive a commercial vehicle for any employer, and since November 18, 2024, it can also cost you your CDL privileges with the state. But there is a clear way out, thousands of drivers have taken it, and we can help you take it too.",
+      intro: "Seeing the word \"prohibited\" next to your name can feel like a door slamming shut. It is not. It is a status, and statuses change. Right now it means you cannot drive a commercial vehicle for any employer, and since November 18, 2024, it can also cost you your CDL privileges with the state. But there is a clear way out. It is the same path every driver in your shoes takes, and we can help you take it too.",
       sections: [
         { h: "What \"prohibited\" means", body: [
           "A drug or alcohol program violation, like a positive test, a refusal, or an employer's actual knowledge of use, puts you in \"prohibited\" status. You cannot perform any safety-sensitive work, including driving a CMV, until your status changes to \"not prohibited.\"",
@@ -236,7 +236,7 @@ export const articles: Article[] = [
       tag: "Clearinghouse",
       title: "Cómo salir del estatus \"prohibido\"",
       description: "Qué significa \"prohibido\" en el Clearinghouse de la FMCSA, cómo afecta su CDL en California y la única forma legal de volver a \"no prohibido\".",
-      intro: "Ver la palabra \"prohibido\" junto a su nombre puede sentirse como una puerta cerrada. No lo es. Es un estatus, y los estatus cambian. Ahora mismo quiere decir que no puede manejar un vehículo comercial para ningún empleador, y desde el 18 de noviembre de 2024 también puede perder su CDL con el estado. Pero hay una salida clara. Miles de choferes ya la tomaron, y le podemos ayudar a tomarla también.",
+      intro: "Ver la palabra \"prohibido\" junto a su nombre puede sentirse como una puerta cerrada. No lo es. Es un estatus, y los estatus cambian. Ahora mismo quiere decir que no puede manejar un vehículo comercial para ningún empleador, y desde el 18 de noviembre de 2024 también puede perder su CDL con el estado. Pero hay una salida clara. Es el mismo camino que toma todo chofer en su situación, y le podemos ayudar a tomarlo también.",
       sections: [
         { h: "Qué significa \"prohibido\"", body: [
           "Una violación del programa de drogas o alcohol le pone en estatus \"prohibido\". Por ejemplo: una prueba positiva, negarse a la prueba, o que su empleador sepa que usted usó. No puede hacer trabajo de seguridad, ni manejar un vehículo comercial, hasta que su estatus cambie a \"no prohibido\".",
