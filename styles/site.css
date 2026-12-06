@@ -268,3 +268,25 @@ footer { padding-block: 48px; border-top: 1px solid var(--line); }
 .doc section { padding: 0; display: grid; gap: 10px; }
 .doc p, .doc li { color: var(--muted); }
 .doc ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+
+/* added: article pages */
+.art { gap: 22px; }
+.art h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); }
+.art h2 { font-size: 1.6rem; }
+.art p, .art li { font-size: 1.08rem; line-height: 1.65; }
+.art .art-intro { color: var(--chalk); font-size: 1.2rem; max-width: none; }
+.art b { color: var(--chalk); }
+.crumbs { font: 600 .8rem/1.2 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.crumbs a { color: var(--muted); }
+.art-draft { display: inline-block; justify-self: start; }
+.art-cta { background: var(--sign); border: 3px solid var(--chalk); border-radius: 12px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 12px; }
+.art-cta h2 { color: var(--chalk); }
+.art-cta p { color: var(--chalk); }
+.art-cta .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.art-cta .fine, .art-cta .fine a { color: var(--chalk); }
+.art-faq { display: grid; gap: 16px; margin: 0; }
+.art-faq dt { font-weight: 800; color: var(--chalk); }
+.art-faq dd { margin: 4px 0 0; color: var(--muted); }
+.post-link { color: inherit; text-decoration: none; }
+.post-link:hover, .post-link:focus-visible { text-decoration: underline; text-decoration-color: var(--caution); }
+.art-index-h1 { font-size: clamp(2.4rem, 6vw, 4rem); }

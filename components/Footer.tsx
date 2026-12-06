@@ -2,6 +2,7 @@ import type { Dict } from "@/content/types";
 import { rich, Confirm } from "@/lib/rich";
 import { site } from "@/site.config";
 import { Brand } from "./Nav";
+import { articlesIndexHref, publishedArticles } from "@/content/articles";
 
 export function Footer({ t, base = "" }: { t: Dict; base?: string }) {
   const privacyHref = t.lang === "es" ? "/es/privacidad/" : "/privacy/";
@@ -28,7 +29,7 @@ export function Footer({ t, base = "" }: { t: Dict; base?: string }) {
               <li><a href={`${base}#process`}>{t.footer.links.process}</a></li>
               <li><a href={`${base}#pricing`}>{t.footer.links.pricing}</a></li>
               <li><a href={`${base}#clearinghouse`}>{t.footer.links.clearinghouse}</a></li>
-              <li><a href={`${base}#articles`}>{t.footer.links.articles}</a></li>
+              <li><a href={publishedArticles(site.review).length ? articlesIndexHref(t.lang) : `${base}#articles`}>{t.footer.links.articles}</a></li>
               <li><a href={`${base}#faq`}>{t.footer.links.faq}</a></li>
               <li><a href={`${base}#partners`}>{t.footer.links.partners}</a></li>
             </ul>

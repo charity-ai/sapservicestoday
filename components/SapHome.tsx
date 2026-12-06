@@ -6,6 +6,7 @@ import { Footer } from "./Footer";
 import { Photo } from "./Photo";
 import { CallbackForm, CopyBadge } from "./ClientBits";
 import { JsonLd } from "./JsonLd";
+import { articlesIndexHref, publishedArticles } from "@/content/articles";
 
 export function SapHome({ t }: { t: Dict }) {
   const badgeCode = `<a href="${site.url}${t.path}">\n  ${t.partners.badgeAnchor}\n  · ${site.name}\n</a>`;
@@ -151,16 +152,20 @@ export function SapHome({ t }: { t: Dict }) {
               <p className="lede">{site.review ? t.articles.ledeReview : t.articles.ledePublic}</p>
             </div>
             <div className="articles">
-              {t.articles.posts.map((p) => (
-                <article className="post" key={p.slug}>
-                  <Photo p={p.photo} />
-                  <span className="tag">{p.tag}</span>
-                  <h3>{p.title}</h3>
-                  <p>{p.text}</p>
-                  {site.review && <span className="slug">{p.slug}</span>}
-                </article>
-              ))}
+              {t.articles.posts.map((p) => {
+                const live = publishedArticles(site.review).some((a) => `${t.lang === "es" ? "/es/articulos/" : "/articles/"}${a[t.lang].slug}` === p.slug);
+                const href = `${p.slug}/`;
+                return (
+                  <article className="post" key={p.slug}>
+                    <Photo p={p.photo} />
+                    <span className="tag">{p.tag}</span>
+                    <h3>{live ? <a className="post-link" href={href}>{p.title}</a> : p.title}</h3>
+                    <p>{p.text}</p>
+                  </article>
+                );
+              })}
             </div>
+            {publishedArticles(site.review).length > 0 && <p style={{ marginTop: 24 }}><a className="btn btn-ghost" href={articlesIndexHref(t.lang)}>{t.footer.links.articles} →</a></p>}
           </div>
         </section>
 

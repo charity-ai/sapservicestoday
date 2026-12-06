@@ -32,6 +32,8 @@ Cloudflare Pages: build command `npm run build`, output directory `out`.
 | Privacy policy (All Minds Clear's own text, EN + ES) | `content/privacy.json` |
 | Look (copied from Option A) | `styles/site.css` |
 | Homepage layout | `components/SapHome.tsx` |
+| Driver articles (EN + ES), drafts for Mabel's approval | `content/articles.ts` |
+| Article page and article index layout | `components/ArticlePage.tsx` |
 
 In content files, `[[text]]` shows an orange "confirm" tag in review mode and `**text**` is bold.
 Photo slots take a `src` (put the file in `public/img/`) and `alt`.
@@ -48,4 +50,6 @@ Photo slots take a `src` (put the file in `public/img/`) and `alt`.
 4. "Rather we call you?" form: set `callbackEndpoint` (e.g. a GoHighLevel webhook), or the form is
    replaced by the phone number when review mode is off.
 5. Have a fluent Spanish reader check `content/es.ts` and the Spanish privacy policy.
-6. Set `review: false`, build, deploy, then connect sapservicestoday.com.
+6. Get Mabel's approval on each article in `content/articles.ts`, then set `approved: true` on it.
+   With review mode off, unapproved articles return "not found" and are left out of the sitemap.
+7. Set `review: false`, build, deploy, then connect sapservicestoday.com.
